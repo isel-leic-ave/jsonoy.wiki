@@ -1,6 +1,6 @@
 **Choose a distinct domain that hasn’t been used in other submissions.** If you have no ideas, feel free to ask an AI tool for help.
 
-Append the name of your chosen domain model in the "Domain" column of the row corresponding to your student number.
+Edit and append the name of your chosen domain model in the "Domain" column of the row corresponding to your student number.
 
 Nr | Classroom | Domain
 -- | --------- | ------
