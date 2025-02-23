@@ -133,7 +133,7 @@ jdbcRepo | LAE | Chat with Channels
 49226 | 41N | 
 51496 | 41D | 
 45824 | 41N | 
-50494 | 44D | Movie, Actor and Review
+50494 | 44D | Movies, Actors and Reviews
 24409 | 42D | 
 51665 | 41D | 
 50530 | 43D | 
