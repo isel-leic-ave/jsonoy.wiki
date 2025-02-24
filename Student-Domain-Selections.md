@@ -20,7 +20,7 @@ jdbcRepo | LAE | Chat with Channels
 44811 | 42D | 
 44799 | 41N | 
 49235 | 44D | 
-50632 | 44D | Reptile, Species, Category
+50632 | 44D | Reptile, Species, Owner
 41900 | 41N | 
 50538 | 42D | 
 51690 | 44D | 
