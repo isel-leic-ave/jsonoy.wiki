@@ -185,7 +185,7 @@ jdbcRepo | LAE | Chat with Channels
 49486 | 42D | Library, Book and Author
 50527 | 43D | 
 50635 | 43D | 
-51771 | 44D | 
+51771 | 44D | Club, Rower and Boat
 44848 | 41N | 
 49481 | 43D | 
 50562 | 41D | 
