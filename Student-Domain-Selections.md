@@ -115,7 +115,7 @@ jdbcRepo | LAE | Chat with Channels
 22575 | 41N | 
 48052 | 41N | 
 50511 | 41D | 
-50504 | 42D | 
+50504 | 42D | Basketball Teams, Players, Statistics
 50560 | 42D | 
 51755 | 41D | 
 51838 | 41D | 
