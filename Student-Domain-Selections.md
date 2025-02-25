@@ -111,7 +111,7 @@ jdbcRepo | LAE | Chat with Channels
 50552 | 44D | 
 50498 | 44D | 
 13184 | 41N | 
-51820 | 44D | Restaurant, Dish, and Chef
+51820 | 44D | 
 22575 | 41N | 
 48052 | 41N | 
 50511 | 41D | 
