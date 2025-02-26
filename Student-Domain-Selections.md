@@ -87,7 +87,7 @@ jdbcRepo | LAE | Chat with Channels
 51454 | 44D | 
 44832 | 41N | 
 50500 | 43D | 
-51745 | 41D | 
+51745 | 41D | Games, Players & Boards, Lines & Columns
 51548 | 44D | 
 50256 | 41N | 
 50924 | 41N | 
