@@ -128,7 +128,7 @@ jdbcRepo | LAE | Chat with Channels
 42182 | 41N | 
 39156 | 41N | 
 51557 | 43D | 
-51624 | 41D | 
+51624 | 41D | Product, Customer and Orders
 48420 | 41N | 
 49226 | 41N | 
 51496 | 41D | 
