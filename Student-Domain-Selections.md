@@ -109,7 +109,7 @@ jdbcRepo | LAE | Chat with Channels
 48905 | 42D | 
 50294 | 41N | 
 50552 | 44D | 
-50498 | 44D | 
+50498 | 44D | Sport, Athlete, Team.
 13184 | 41N | 
 51820 | 44D | 
 22575 | 41N | 
