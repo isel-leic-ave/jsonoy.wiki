@@ -157,7 +157,7 @@ jdbcRepo | LAE | Chat with Channels
 36896 | 41N | 
 51447 | 41D | 
 50483 | 43D | 
-36834 | 41N | 
+36834 | 41N | Music Label, Album and Artist
 46905 | 41N | 
 50549 | 44D | 
 44880 | 41N | 
