@@ -14,7 +14,7 @@ jdbcRepo | LAE | Chat with Channels
 51510 | 41D | 
 49420 | 43D | 
 51766 | 41D | 
-51807 | 41D | 
+51807 | 41D | Hotel, Rooms, Guest
 51585 | 43D | 
 50519 | 43D | 
 44811 | 42D | 
