@@ -74,7 +74,7 @@ jdbcRepo | LAE | Chat with Channels
 50453 | 41D | 
 50482 | 42D | 
 51642 | 44D | 
-46377 | 41N | 
+46377 | 41N | Ingredient, Meal, Menu
 50548 | 43D | 
 48313 | 42D | 
 50462 | 43D | 
