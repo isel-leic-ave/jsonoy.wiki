@@ -108,7 +108,7 @@ jdbcRepo | LAE | Chat with Channels
 51191 | 41N | 
 48905 | 42D | 
 50294 | 41N | 
-50552 | 44D | 
+50552 | 44D | Music Festival, Performance, Location
 50498 | 44D | Sport, Athlete, Team.
 13184 | 41N | 
 51820 | 44D | 
