@@ -56,7 +56,7 @@ jdbcRepo | LAE | Chat with Channels
 49877 | 43D | 
 51567 | 42D | 
 51846 | 43D | 
-51733 | 44D | 
+51733 | 44D | Hospitals, patients and medication
 48296 | 41N | 
 49454 | 41N | 
 46362 | 44D | 
