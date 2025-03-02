@@ -173,7 +173,7 @@ jdbcRepo | LAE | Chat with Channels
 51786 | 42D | 
 51773 | 42D | 
 51577 | 44D | 
-51967 | 41D | 
+51967 | 41D | Customers, Bank Accounts and Transactions
 51854 | 43D | 
 50505 | 43D | 
 51497 | 44D | 
