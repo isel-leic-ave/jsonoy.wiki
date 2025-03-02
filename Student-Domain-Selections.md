@@ -84,7 +84,7 @@ jdbcRepo | LAE | Chat with Channels
 47219 | 41N | 
 50491 | 41D | 
 46372 | 41N | 
-51454 | 44D | 
+51454 | 44D | Company, Employee, Department, Project
 44832 | 41N | 
 50500 | 43D | 
 51745 | 41D | Games, Players & Boards (Squares -> Rows & Columns)
