@@ -73,7 +73,7 @@ jdbcRepo | LAE | Chat with Channels
 51951 | 41D | 
 50453 | 41D | 
 50482 | 42D | 
-51642 | 44D | 
+51642 | 44D | Artist, Artwork, Exhibition
 46377 | 41N | Ingredient, Meal, Menu
 50548 | 43D | 
 48313 | 42D | 
