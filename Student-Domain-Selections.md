@@ -122,7 +122,7 @@ jdbcRepo | LAE | Chat with Channels
 51684 | 44D | 
 51619 | 42D | 
 39734 | 41N | 
-51650 | 44D | 
+51650 | 44D | Pole, Fencer, Club, Match
 51746 | 42D | 
 51440 | 41D | 
 42182 | 41N | 
