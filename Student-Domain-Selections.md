@@ -12,7 +12,7 @@ jdbcRepo | LAE | Chat with Channels
 51271 | 42D | 
 51007 | 42D | 
 51510 | 41D | 
-49420 | 43D | Reino,Castelo,Rei
+49420 | 43D | Kingdom,Castle,King
 51766 | 41D | 
 51807 | 41D | Hotel, Rooms, Guest
 51585 | 43D | 
