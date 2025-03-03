@@ -132,7 +132,7 @@ jdbcRepo | LAE | Chat with Channels
 48420 | 41N | 
 49226 | 41N | 
 51496 | 41D | 
-45824 | 41N | 
+45824 | 41N | Book, Author(s) and Publisher
 50494 | 44D | Movies, Actors and Reviews
 24409 | 42D | 
 51665 | 41D | 
