@@ -69,7 +69,7 @@ jdbcRepo | LAE | Chat with Channels
 51494 | 44D | 
 51808 | 41D | Shelter, Pet, Adopter
 51886 | 42D | 
-51645 | 41D | 
+51645 | 41D | Parlament, Party, Representative
 51951 | 41D | 
 50453 | 41D | 
 50482 | 42D | 
