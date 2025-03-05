@@ -151,7 +151,7 @@ jdbcRepo | LAE | Chat with Channels
 51779 | 44D | 
 51870 | 44D | 
 51830 | 43D | 
-50490 | 41D | 
+50490 | 41D | SpaceMission, Astronaut, Spacecraft
 50502 | 42D | 
 48065 | 41N | 
 36896 | 41N | 
