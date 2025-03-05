@@ -155,7 +155,7 @@ jdbcRepo | LAE | Chat with Channels
 50502 | 42D | 
 48065 | 41N | 
 36896 | 41N | 
-51447 | 41D | 
+51447 | 41D | Farm, Hive, Bee
 50483 | 43D | 
 36834 | 41N | Music Label, Album and Artist
 46905 | 41N | 
