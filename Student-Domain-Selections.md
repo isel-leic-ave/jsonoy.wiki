@@ -79,7 +79,7 @@ jdbcRepo | LAE | Chat with Channels
 48313 | 42D | 
 50462 | 43D | 
 48330 | 42D | 
-50467 | 41D | Coach,Swimmer,SwimmingClub
+50467 | 41D | Coach, Swimmer, SwimmingClub
 48053 | 41N | 
 47219 | 41N | 
 50491 | 41D | 
