@@ -24,7 +24,7 @@ jdbcRepo | LAE | Chat with Channels
 41900 | 41N | 
 50538 | 42D | 
 51690 | 44D | 
-50244 | 41N | 
+50244 | 41N | Cases, Tasks, Logs
 52088 | 44D | 
 51777 | 41D | 
 51532 | 41N | 
