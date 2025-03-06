@@ -94,7 +94,7 @@ jdbcRepo | LAE | Chat with Channels
 51682 | 44D | 
 47274 | 43D | 
 51283 | 44D | 
-51672 | 42D | 
+51672 | 42D | Nature reserve, animal, diet, status
 41069 | 41N | 
 50055 | 44D | 
 44794 | 41N | 
