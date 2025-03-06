@@ -159,7 +159,7 @@ jdbcRepo | LAE | Chat with Channels
 50483 | 43D | 
 36834 | 41N | Music Label, Album and Artist
 46905 | 41N | 
-50549 | 44D | 
+50549 | 44D | Museum, Exhibition and Artwork
 44880 | 41N | 
 50518 | 43D | 
 50522 | 42D | 
