@@ -64,7 +64,7 @@ jdbcRepo | LAE | Chat with Channels
 51607 | 41D | 
 38057 | 41N | 
 51562 | 41D | 
-50503 | 43D | 
+50503 | 43D | Basketball League, Team, Match, Referee
 51618 | 41D | 
 51494 | 44D | 
 51808 | 41D | Shelter, Pet, Adopter
