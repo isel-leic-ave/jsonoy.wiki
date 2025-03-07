@@ -38,7 +38,7 @@ jdbcRepo | LAE | Chat with Channels
 50541 | 43D | 
 51391 | 44D | Game, Character, Items
 50514 | 43D | TV Shows, Characters, Episodes
-49503 | 41N | 
+49503 | 41N | Library, Book, Member
 40911 |  | 
 51744 | 41D | 
 48190 | 42D | 
