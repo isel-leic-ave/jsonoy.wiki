@@ -111,7 +111,7 @@ jdbcRepo | LAE | Chat with Channels
 50552 | 44D | Music Festival, Performance, Location
 50498 | 44D | Sport, Athlete, Team.
 13184 | 41N | 
-51820 | 44D | 
+51820 | 44D | Hospital, Doctor, Patient
 22575 | 41N | 
 48052 | 41N | 
 50511 | 41D | 
