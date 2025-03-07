@@ -191,5 +191,5 @@ jdbcRepo | LAE | Chat with Channels
 50562 | 41D | 
 41412 | 41N | 
 51590 | 42D | 
-51484 | 41D | 
+51484 | 41D | Products, Suppliers, Inventory
 
