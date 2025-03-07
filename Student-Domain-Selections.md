@@ -163,7 +163,7 @@ jdbcRepo | LAE | Chat with Channels
 44880 | 41N | 
 50518 | 43D | 
 50522 | 42D | 
-51405 | 41D | 
+51405 | 41D | Trainer, athlete, Training Plan
 51544 | 43D | 
 49448 | 41N | 
 50451 | 43D | 
