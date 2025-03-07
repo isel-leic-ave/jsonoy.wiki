@@ -105,7 +105,7 @@ jdbcRepo | LAE | Chat with Channels
 51460 | 44D | Basketball League, Team, Players and Coach
 35455 | 41N | 
 51445 | 41D | University, Department, Professor
-51191 | 41N | 
+51191 | 41N | SambaSchool, Wing, Costume and Member 
 48905 | 42D | 
 50294 | 41N | 
 50552 | 44D | Music Festival, Performance, Location
