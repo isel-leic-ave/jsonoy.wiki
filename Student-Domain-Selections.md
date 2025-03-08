@@ -165,7 +165,7 @@ jdbcRepo | LAE | Chat with Channels
 50522 | 42D | 
 51405 | 41D | Trainer, athlete, Training Plan
 51544 | 43D | 
-49448 | 41N | Aquário, tanque, peixes
+49448 | 41N | Aquarium, tank, fish
 50451 | 43D | 
 48951 | 43D | 
 43583 | 41N | 
