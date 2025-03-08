@@ -54,7 +54,7 @@ jdbcRepo | LAE | Chat with Channels
 50506 | 43D | 
 48062 | 41N | 
 49877 | 43D | 
-51567 | 42D | 
+51567 | 42D | Equipment, Maintenance and Technicians
 51846 | 43D | 
 51733 | 44D | Hospitals, patients and medication
 48296 | 41N | 
