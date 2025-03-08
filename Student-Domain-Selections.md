@@ -31,7 +31,7 @@ jdbcRepo | LAE | Chat with Channels
 49214 | 41N | 
 50499 | 43D | 
 50456 | 41D | Company, Departments, Employees
-51661 | 43D | 
+51661 | 43D | Florist, Customers, Order, Flower
 50475 | 43D | 
 51747 | 43D | 
 50523 | 41D | 
