@@ -49,7 +49,7 @@ jdbcRepo | LAE | Chat with Channels
 51634 | 43D | Mall, stores, floor and customers
 51752 | 41D | Airline -> Flights -> Passengers 
 47243 | 44D | 
-51662 | 41D | 
+51662 | 41D | Farm -> Chicken -> Eggs
 46084 | 41N | 
 50506 | 43D | 
 48062 | 41N | 
