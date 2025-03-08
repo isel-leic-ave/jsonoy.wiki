@@ -141,7 +141,7 @@ jdbcRepo | LAE | Chat with Channels
 51273 | 41N | Zoo, Animal, Habitat, Zookeeper
 49506 | 43D | 
 51703 | 42D | 
-51457 | 41D | 
+51457 | 41D | Brand, Gear, Product
 47264 | 42D | 
 51423 | 41D | 
 46068 | 41N | 
