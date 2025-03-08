@@ -59,7 +59,7 @@ jdbcRepo | LAE | Chat with Channels
 51733 | 44D | Hospitals, patients and medication
 48296 | 41N | 
 49454 | 41N | 
-46362 | 44D | 
+46362 | 44D | Music,Album,Singer
 35164 | 41N | 
 51607 | 41D | 
 38057 | 41N | 
