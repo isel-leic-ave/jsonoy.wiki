@@ -34,7 +34,7 @@ jdbcRepo | LAE | Chat with Channels
 51661 | 43D | Florist, Customers, Order, Flower
 50475 | 43D | 
 51747 | 43D | 
-50523 | 41D | 
+50523 | 41D | User, Journal Entry, Habit
 50541 | 43D | 
 51391 | 44D | Game, Character, Items
 50514 | 43D | TV Shows, Characters, Episodes
