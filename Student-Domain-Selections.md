@@ -30,7 +30,7 @@ jdbcRepo | LAE | Chat with Channels
 51532 | 41N | 
 49214 | 41N | 
 50499 | 43D | 
-50456 | 41D | 
+50456 | 41D | Company, Departments, Employees
 51661 | 43D | 
 50475 | 43D | 
 51747 | 43D | 
