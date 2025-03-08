@@ -129,7 +129,7 @@ jdbcRepo | LAE | Chat with Channels
 39156 | 41N | 
 51557 | 43D | 
 51624 | 41D | Product, Customer and Orders
-48420 | 41N | 
+48420 | 41N | Weather Stations, Storms, Forecasts, Climate Data
 49226 | 41N | Taylor Swift: Song, Genre, Era
 51496 | 41D | 
 45824 | 41N | Book, Author(s) and Publisher
