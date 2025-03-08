@@ -177,7 +177,7 @@ jdbcRepo | LAE | Chat with Channels
 51854 | 43D | 
 50505 | 43D | 
 51497 | 44D | 
-50258 | 41N | 
+50258 | 41N | Company, Store, Employee
 50474 | 43D | 
 51689 | 44D | 
 35480 | 41N | Team, Player, Stat
