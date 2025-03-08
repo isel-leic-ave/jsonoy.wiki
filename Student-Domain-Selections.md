@@ -149,7 +149,7 @@ jdbcRepo | LAE | Chat with Channels
 51620 | 43D | 
 48354 | 42D | 
 51779 | 44D | 
-51870 | 44D | 
+51870 | 44D | University, Courses, Subjects
 51830 | 43D | 
 50490 | 41D | SpaceMission, Astronaut, Spacecraft
 50502 | 42D | 
