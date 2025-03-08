@@ -143,7 +143,7 @@ jdbcRepo | LAE | Chat with Channels
 51703 | 42D | 
 51457 | 41D | Brand, Gear, Product
 47264 | 42D | 
-51423 | 41D | 
+51423 | 41D | Restaurant, Menu, Dish, Chef
 46068 | 41N | 
 52123 | 44D | 
 51620 | 43D | 
