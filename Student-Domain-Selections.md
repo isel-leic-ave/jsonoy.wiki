@@ -22,7 +22,7 @@ jdbcRepo | LAE | Chat with Channels
 49235 | 44D | 
 50632 | 44D | Reptile, Species, Owner
 41900 | 41N | 
-50538 | 42D | 
+50538 | 42D | Order, Client, Address, Items
 51690 | 44D | Theater, Play, Actor
 50244 | 41N | Cases, Tasks, Logs
 52088 | 44D | 
