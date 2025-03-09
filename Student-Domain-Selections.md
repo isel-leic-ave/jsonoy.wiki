@@ -43,7 +43,7 @@ jdbcRepo | LAE | Chat with Channels
 40911 |  | 
 51744 | 41D | 
 48190 | 42D | 
-51822 | 44D | 
+51822 | 44D | Computer, Component, Supplier
 48250 | 44D | 
 51517 | 44D | 
 52079 | 42D | Firm, Employee, Product, Store
