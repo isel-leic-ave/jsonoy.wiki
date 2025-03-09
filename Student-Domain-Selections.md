@@ -121,7 +121,7 @@ jdbcRepo | LAE | Chat with Channels
 51755 | 41D | Farm, Field, Crop
 51838 | 41D | Countries, Leagues, Teams, Manager
 51684 | 44D | 
-51619 | 42D | 
+51619 | 42D | Gym, Trainer, Member
 39734 | 41N | TectonicPlate, FaultLine, Earthquake, Seismometer
 51650 | 44D | Pole, Fencer, Club, Match
 51746 | 42D | Rugby Player, Formation, Position
