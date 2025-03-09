@@ -190,7 +190,7 @@ jdbcRepo | LAE | Chat with Channels
 44848 | 41N | 
 49481 | 43D | 
 50562 | 41D | 
-41412 | 41N | 
+41412 | 41N | Card,CardSet,Collection
 51590 | 42D | Author, Book, Publisher and Genre
 51484 | 41D | Products, Suppliers, Inventory
 47187 | 41N | Dogs, Cats, Birds
