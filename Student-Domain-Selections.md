@@ -169,7 +169,7 @@ jdbcRepo | LAE | Chat with Channels
 50451 | 43D | 
 48951 | 43D | 
 43583 | 41N | 
-51741 | 44D | Research Institution, Investigation, Researchers
+51741 | 44D | Research Institution, Research, Researchers
 51786 | 42D | Company, Bus, BusDriver
 51773 | 42D | Properties, Brokers, Clients
 51577 | 44D | 
