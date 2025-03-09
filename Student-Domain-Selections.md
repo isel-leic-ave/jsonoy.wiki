@@ -177,7 +177,7 @@ jdbcRepo | LAE | Chat with Channels
 51967 | 41D | Customers, Bank Accounts and Transactions
 51854 | 43D | 
 50505 | 43D | 
-51497 | 44D | 
+51497 | 44D | Detective Agency, Detectives, Cases, and Clues
 50258 | 41N | Company, Store, Employee
 50474 | 43D | 
 51689 | 44D | 
