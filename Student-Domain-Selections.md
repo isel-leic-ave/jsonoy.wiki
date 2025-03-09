@@ -182,7 +182,7 @@ jdbcRepo | LAE | Chat with Channels
 50474 | 43D | 
 51689 | 44D | 
 35480 | 41N | Team, Player, Stat
-51490 | 42D | 
+51490 | 42D | Workshop, Instructor, Attendee
 49486 | 42D | Library, Book and Author
 50527 | 43D | 
 50635 | 43D | 
