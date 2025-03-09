@@ -11,7 +11,7 @@ jdbcRepo | LAE | Chat with Channels
 51700 | 44D | 
 51271 | 42D | 
 51007 | 42D | 
-41504 | 42D | Movie, Actor, Director
+41504 | 42D | Event, Playlist, Music
 51510 | 41D | 
 49420 | 43D | Kingdom,Castle,King
 51766 | 41D | Circuit, Driver, Location, Result, Team
