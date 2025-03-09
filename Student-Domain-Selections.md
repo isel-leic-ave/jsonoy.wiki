@@ -16,7 +16,7 @@ jdbcRepo | LAE | Chat with Channels
 49420 | 43D | Kingdom,Castle,King
 51766 | 41D | Circuit, Driver, Location, Result, Team
 51807 | 41D | Hotel, Rooms, Guest
-51585 | 43D | 
+51585 | 43D | Cinema , movie , director
 50519 | 43D | 
 44811 | 42D | 
 44799 | 41N | 
