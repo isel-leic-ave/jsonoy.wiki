@@ -26,7 +26,7 @@ jdbcRepo | LAE | Chat with Channels
 50538 | 42D | Order, Client, Address, Items
 51690 | 44D | Theater, Play, Actor
 50244 | 41N | Cases, Tasks, Logs
-52088 | 44D | 
+52088 | 44D | Ferrari, Driver, Race Result, Specifications
 51777 | 41D | 
 51532 | 41N | 
 49214 | 41N | 
