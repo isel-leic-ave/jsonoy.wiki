@@ -193,6 +193,6 @@ jdbcRepo | LAE | Chat with Channels
 41412 | 41N | 
 51590 | 42D | Author, Book, Publisher and Genre
 51484 | 41D | Products, Suppliers, Inventory
-47187 | 41N | 
+47187 | 41N | Dogs, Cats, Birds
 51476 | 44D | Casino, Player, Bet
 
