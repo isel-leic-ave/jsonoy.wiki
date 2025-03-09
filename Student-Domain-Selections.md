@@ -46,7 +46,7 @@ jdbcRepo | LAE | Chat with Channels
 51822 | 44D | 
 48250 | 44D | 
 51517 | 44D | 
-52079 | 42D | 
+52079 | 42D | Firm, Employee, Product, Store
 51634 | 43D | Mall, stores, floor and customers
 51752 | 41D | Airline -> Flights -> Passengers 
 47243 | 44D | 
