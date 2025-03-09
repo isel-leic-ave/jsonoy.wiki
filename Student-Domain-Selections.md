@@ -191,7 +191,7 @@ jdbcRepo | LAE | Chat with Channels
 49481 | 43D | 
 50562 | 41D | 
 41412 | 41N | 
-51590 | 42D | 
+51590 | 42D | Author, Book, Publisher and Genre
 51484 | 41D | Products, Suppliers, Inventory
 47187 | 41N | 
 
