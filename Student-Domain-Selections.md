@@ -78,7 +78,7 @@ jdbcRepo | LAE | Chat with Channels
 46377 | 41N | Ingredient, Meal, Menu
 50548 | 43D | 
 48313 | 42D | Brand, Product, Category
-50462 | 43D | 
+50462 | 43D | Cat, Adopter, Adoption
 48330 | 42D | 
 50467 | 41D | Coach, Swimmer, SwimmingClub
 48053 | 41N | 
