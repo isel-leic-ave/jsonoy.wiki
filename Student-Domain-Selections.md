@@ -52,7 +52,7 @@ jdbcRepo | LAE | Chat with Channels
 47243 | 44D | Classroom, Teacher, Student
 51662 | 41D | Farm -> Chicken -> Eggs
 46084 | 41N | 
-50506 | 43D | Museum -> Exhibition -> Artwork -> Artist 
+50506 | 43D | Tournament -> Groups -> Teams -> Player
 48062 | 41N | 
 49877 | 43D | Bakery, Bread Type, Ingredient, Baker
 51567 | 42D | Equipment, Maintenance and Technicians
