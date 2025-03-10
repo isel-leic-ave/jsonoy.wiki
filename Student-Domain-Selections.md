@@ -27,7 +27,7 @@ jdbcRepo | LAE | Chat with Channels
 51690 | 44D | Theater, Play, Actor
 50244 | 41N | Case, Task, Log, Analyst
 52088 | 44D | Ferrari, Driver, Race Result, Specifications
-51777 | 41D | 
+51777 | 41D | Amusement Park, Rides, Employes
 51532 | 41N | 
 49214 | 41N | Department, Employee, Project, Task
 50499 | 43D | User, Role, Permission
