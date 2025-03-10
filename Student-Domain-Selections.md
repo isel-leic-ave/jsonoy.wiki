@@ -58,7 +58,7 @@ jdbcRepo | LAE | Chat with Channels
 51567 | 42D | Equipment, Maintenance and Technicians
 51846 | 43D | Orders, Routes, Relays
 51733 | 44D | Hospitals, patients and medication
-48296 | 41N | 
+48296 | 41N | Country, PoliticalParty, Politician
 49454 | 41N | 
 46362 | 44D | Music,Album,Singer
 35164 | 41N | 
