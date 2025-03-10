@@ -56,7 +56,7 @@ jdbcRepo | LAE | Chat with Channels
 48062 | 41N | 
 49877 | 43D | Bakery, Bread Type, Ingredient, Baker
 51567 | 42D | Equipment, Maintenance and Technicians
-51846 | 43D | Chef, Dish, Menu
+51846 | 43D | Orders, Routes, Relays
 51733 | 44D | Hospitals, patients and medication
 48296 | 41N | 
 49454 | 41N | 
