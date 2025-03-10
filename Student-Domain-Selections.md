@@ -149,7 +149,7 @@ jdbcRepo | LAE | Chat with Channels
 52123 | 44D | 
 51620 | 41D | Team, Player, PlayerStats 
 48354 | 42D | 
-51779 | 44D | 
+51779 | 44D | SpaceStation, Astronaut, Mission, Experiment
 51870 | 44D | University, Courses, Subjects
 51830 | 43D | Ballet School, Shows, Dancers 
 50490 | 41D | SpaceMission, Astronaut, Spacecraft
