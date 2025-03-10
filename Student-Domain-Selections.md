@@ -29,7 +29,7 @@ jdbcRepo | LAE | Chat with Channels
 52088 | 44D | Ferrari, Driver, Race Result, Specifications
 51777 | 41D | 
 51532 | 41N | 
-49214 | 41N | 
+49214 | 41N | Department, Employee, Project, Task
 50499 | 43D | User, Role, Permission
 50456 | 41D | Company, Departments, Employees
 51661 | 43D | Florist, Customers, Order, Flower
