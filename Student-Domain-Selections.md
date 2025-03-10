@@ -100,7 +100,7 @@ jdbcRepo | LAE | Chat with Channels
 50055 | 44D | Director, Script, Scene, Characters
 44794 | 41N | 
 45828 | 41N | 
-49972 | 42D | 
+49972 | 42D | Cities, Districts, Infrastructure, Zoning Regulations
 49504 | 42D | 
 48063 | 41N | Agency, Travel, Tourist 
 51460 | 44D | Basketball League, Team, Players and Coach
