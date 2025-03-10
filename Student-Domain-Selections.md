@@ -151,7 +151,7 @@ jdbcRepo | LAE | Chat with Channels
 48354 | 42D | 
 51779 | 44D | 
 51870 | 44D | University, Courses, Subjects
-51830 | 43D | 
+51830 | 43D | Ballet School, Shows, Dancers 
 50490 | 41D | SpaceMission, Astronaut, Spacecraft
 50502 | 42D | 
 48065 | 41N | 
