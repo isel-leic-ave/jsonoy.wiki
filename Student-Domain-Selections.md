@@ -140,7 +140,7 @@ jdbcRepo | LAE | Chat with Channels
 50530 | 43D | 
 51691 | 44D | Software, Module, Function
 51273 | 41N | Zoo, Animal, Habitat, Zookeeper
-49506 | 43D | 
+49506 | 43D | League, Club, Player
 51703 | 42D | 
 51457 | 41D | Brand, Gear, Product
 47264 | 42D | 
