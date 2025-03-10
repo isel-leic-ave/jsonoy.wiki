@@ -41,7 +41,7 @@ jdbcRepo | LAE | Chat with Channels
 50514 | 43D | TV Shows, Characters, Episodes
 49503 | 41N | Library, Book, Member
 40911 |  | 
-51744 | 41D | 
+51744 | 41D | Shop, Customer, Movies, Address
 48190 | 42D | 
 51822 | 44D | Computer, Component, Supplier
 48250 | 44D | 
