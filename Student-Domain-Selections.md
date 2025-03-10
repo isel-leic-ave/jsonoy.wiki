@@ -7,7 +7,7 @@ Nr | Classroom | Domain
 jsonoy | LAE | Classrooms, Students and Grades
 jdbcRepo | LAE | Chat with Channels
 51561 | 41D | Player(football), Trophies, Club, League
-51498 | 43D | 
+51498 | 43D | Reseller, Games, Genres, Publisher, Developer
 51700 | 44D | Wallet, Transaction, Category
 51271 | 42D | Bikers, Bikes, Clubs
 51007 | 42D | User, Post, Comment
