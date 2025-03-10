@@ -10,7 +10,7 @@ jdbcRepo | LAE | Chat with Channels
 51498 | 43D | 
 51700 | 44D | Wallet, Transaction, Category
 51271 | 42D | Bikers, Bikes, Clubs
-51007 | 42D | 
+51007 | 42D | User, Post, Comment
 41504 | 42D | Event, Playlist, Music
 51510 | 41D | 
 49420 | 43D | Kingdom,Castle,King
