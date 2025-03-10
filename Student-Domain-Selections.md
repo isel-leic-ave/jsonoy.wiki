@@ -180,7 +180,7 @@ jdbcRepo | LAE | Chat with Channels
 51497 | 44D | Detective Agency, Detectives, Cases, and Clues
 50258 | 41N | Company, Store, Employee
 50474 | 43D | 
-51689 | 44D | 
+51689 | 44D | Product, Order and User
 35480 | 41N | Team, Player, Stats
 51490 | 42D | Workshop, Instructor, Attendee
 49486 | 42D | Library, Book and Author
