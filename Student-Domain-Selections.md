@@ -93,7 +93,7 @@ jdbcRepo | LAE | Chat with Channels
 50256 | 41N | Club, Team, Players, Statistics
 50924 | 41N | 
 51682 | 44D | Recipes, Ingredients, and Cuisines
-47274 | 43D | Fitness, Exercise, User
+47274 | 43D | User, Habit, HabitGoal
 51283 | 44D | 
 51672 | 42D | Nature reserve, animal, diet, behavior
 41069 | 41N | 
