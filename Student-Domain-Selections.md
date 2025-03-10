@@ -173,7 +173,7 @@ jdbcRepo | LAE | Chat with Channels
 51741 | 44D | Research Institution, Research, Researchers
 51786 | 42D | Company, Bus, BusDriver
 51773 | 42D | Properties, Brokers, Clients
-51577 | 44D | 
+51577 | 44D | Movie, Cinema, Movie Session
 51967 | 41D | Customers, Bank Accounts and Transactions
 51854 | 43D | 
 50505 | 43D | Music Genre, Band, Album
