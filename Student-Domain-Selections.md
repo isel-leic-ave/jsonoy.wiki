@@ -76,7 +76,7 @@ jdbcRepo | LAE | Chat with Channels
 50482 | 42D | 
 51642 | 44D | Artist, Artwork, Exhibition
 46377 | 41N | Ingredient, Meal, Menu
-50548 | 43D | 
+50548 | 43D | Navy, Almirant, Officer
 48313 | 42D | Brand, Product, Category
 50462 | 43D | Cat, Adopter, Adoption
 48330 | 42D | 
