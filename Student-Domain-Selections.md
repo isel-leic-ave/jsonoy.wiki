@@ -92,7 +92,7 @@ jdbcRepo | LAE | Chat with Channels
 51548 | 44D | Garden, Tree, Fruit
 50256 | 41N | 
 50924 | 41N | 
-51682 | 44D | 
+51682 | 44D | Recipes, Ingredients, and Cuisines
 47274 | 43D | 
 51283 | 44D | 
 51672 | 42D | Nature reserve, animal, diet, behavior
