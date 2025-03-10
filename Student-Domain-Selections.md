@@ -61,7 +61,7 @@ jdbcRepo | LAE | Chat with Channels
 48296 | 41N | Country, PoliticalParty, Politician
 49454 | 41N | 
 46362 | 44D | Music,Album,Singer
-35164 | 41N | 
+35164 | 41N | WRC Teams, Drivers, Races, and Results
 51607 | 41D | 
 38057 | 41N | 
 51562 | 41D | 
