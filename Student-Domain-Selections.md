@@ -188,7 +188,7 @@ jdbcRepo | LAE | Chat with Channels
 50635 | 43D | 
 51771 | 44D | Club, Rower and Boat
 44848 | 41N | 
-49481 | 43D | 
+49481 | 43D | Runner, Race, RaceResult
 50562 | 41D | 
 41412 | 41N | Card,CardSet,Collection
 51590 | 42D | Author, Book, Publisher and Genre
