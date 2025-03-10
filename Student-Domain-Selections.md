@@ -147,7 +147,7 @@ jdbcRepo | LAE | Chat with Channels
 51423 | 41D | Restaurant, Menu, Dish, Chef
 46068 | 41N | 
 52123 | 44D | 
-51620 | 43D | 
+51620 | 41D | Team, Player, PlayerStats 
 48354 | 42D | 
 51779 | 44D | 
 51870 | 44D | University, Courses, Subjects
