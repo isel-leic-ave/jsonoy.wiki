@@ -45,7 +45,7 @@ jdbcRepo | LAE | Chat with Channels
 48190 | 42D | 
 51822 | 44D | Computer, Component, Supplier
 48250 | 44D | 
-51517 | 44D | 
+51517 | 44D | Skatepark, Skateboard, Skater
 52079 | 42D | Firm, Employee, Product, Store
 51634 | 43D | Mall, stores, floor and customers
 51752 | 41D | Airline -> Flights -> Passengers 
