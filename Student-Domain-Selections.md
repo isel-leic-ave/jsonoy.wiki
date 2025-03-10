@@ -114,7 +114,7 @@ jdbcRepo | LAE | Chat with Channels
 13184 | 41N | 
 51820 | 44D | Hospital, Doctor, Patient
 22575 | 41N | 
-48052 | 41N | 
+48052 | 41N | Dungeons & Dragons
 50511 | 41D | 
 50504 | 42D | Basketball Teams, Players, Statistics
 50560 | 42D | 
