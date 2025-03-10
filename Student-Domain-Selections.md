@@ -72,7 +72,7 @@ jdbcRepo | LAE | Chat with Channels
 51886 | 42D | 
 51645 | 41D | Parlament, Party, Representative
 51951 | 41D | Book, Character, StoryArc
-50453 | 41D | 
+50453 | 41D | Headquarters, Soldier, Rank, Activity
 50482 | 42D | 
 51642 | 44D | Artist, Artwork, Exhibition
 46377 | 41N | Ingredient, Meal, Menu
