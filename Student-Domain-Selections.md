@@ -54,7 +54,7 @@ jdbcRepo | LAE | Chat with Channels
 46084 | 41N | 
 50506 | 43D | 
 48062 | 41N | 
-49877 | 43D | 
+49877 | 43D | Bakery, Bread Type, Ingredient, Baker
 51567 | 42D | Equipment, Maintenance and Technicians
 51846 | 43D | 
 51733 | 44D | Hospitals, patients and medication
