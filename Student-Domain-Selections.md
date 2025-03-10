@@ -128,7 +128,7 @@ jdbcRepo | LAE | Chat with Channels
 51440 | 41D | 
 42182 | 41N | 
 39156 | 41N | 
-51557 | 43D | 
+51557 | 43D | Handball (league), Club, Players, Coaches
 51624 | 41D | Product, Customer and Orders
 48420 | 41N | Weather Stations, Storms, Forecasts, Climate Data
 49226 | 41N | Taylor Swift: Concert, Era, Song, Genre
