@@ -163,7 +163,7 @@ jdbcRepo | LAE | Chat with Channels
 50549 | 44D | Museum, Exhibition and Artwork
 44880 | 41N | 
 50518 | 43D | Gym, Member, Address, GymClasses
-50522 | 42D | 
+50522 | 42D | Player, Team, Match
 51405 | 41D | Trainer, athlete, Training Plan
 51544 | 43D | Artist, Album, Song
 49448 | 41N | Aquarium, tank, fish
